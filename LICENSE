@@ -1,0 +1,48 @@
+# Non-Commercial AI Restriction License (NCARL)
+Version 1.0
+
+Copyright (c) 2025 megayuchi
+
+## 1. Grant of License
+
+Permission is hereby granted, free of charge, to any individual or organization obtaining a copy of this software and associated documentation files (the "Software"), to use and modify the Software, subject to the terms and restrictions of this License.
+
+This License permits personal, educational, research, and other non-commercial use by individuals and organizations.
+
+Commercial use of the Software is strictly prohibited without prior express written permission from the copyright holder.
+
+## 2. Modification
+
+Users are permitted to modify, adapt, and create derivative works based on the Software for their own permitted non-commercial use.
+
+However, the permission to modify the Software does not include permission to distribute, publish, sublicense, or otherwise make available the original or modified source code to third parties.
+
+## 3. Redistribution Prohibition
+
+Redistribution of the Software's source code, whether in its original or modified form, is strictly prohibited without prior express written permission from the copyright holder.
+
+This prohibition includes, but is not limited to:
+
+- Publishing the original or modified source code in public or private repositories.
+- Distributing source code through websites, package registries, forums, or other platforms.
+- Sharing source code with third parties, whether free of charge or for compensation.
+- Sublicensing or transferring rights to the source code.
+- Making the source code available to the public or specific third parties through any other means.
+
+## 4. AI AND MACHINE LEARNING TRAINING PROHIBITION
+
+The Software, including its source code, object code, documentation, and any portion or derivative representation thereof, MUST NOT be used, directly or indirectly, in whole or in part, for the purpose of training, pre-training, fine-tuning, optimizing, or otherwise training or improving any Artificial Intelligence (AI) or Machine Learning (ML) model or system without the prior express written permission of the copyright holder.
+
+This prohibition includes, but is not limited to:
+
+- Training, pre-training, and fine-tuning of Large Language Models (LLMs).
+- Training of AI-powered code generation, code completion, and programming assistance models.
+- Training of neural networks, deep learning models, and other machine learning systems.
+- Supervised, unsupervised, self-supervised, and reinforcement learning.
+- Knowledge distillation and transfer learning.
+- Inclusion of the Software or its source code in datasets, corpora, or collections intended for AI or machine learning training.
+- Tokenization, embedding generation, feature extraction, or other transformations of the Software for use in AI or machine learning training.
+- Generating synthetic training data or derivative representations from the Software for AI or machine learning training.
+- Any equivalent or successor techniques developed in the future for training or improving AI or machine learning systems.
+
+This prohibition applies regardless of whether the training is conducted for commercial or non-commercial purposes, whether the model is proprietary or open-source, and whether the
